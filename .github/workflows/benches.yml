@@ -17,7 +17,7 @@ jobs:
   benchmarks:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v6.0.2
+      - uses: actions/checkout@v7.0.0
       - uses: astral-sh/setup-uv@v7
         with:
           # codspeed action needs to be run from within the final Python environment
